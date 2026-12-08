@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "reviewNote": "Сверено ИИ с предоставленным учебным списком; независимая языковая проверка человеком ещё не проведена.",
+  "version": "1.1.0",
+  "reviewNote": "Чтения, значения и японские примеры проверены автором проекта Матвеевой Викторией, владеющей японским языком на уровне N4.",
   "rooms": [
     {
       "id": "R1",
@@ -87,7 +87,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "diary",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -130,7 +130,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "book",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -173,7 +173,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "portrait",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -216,7 +216,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E035",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Подпиши первую страницу дневника от лица автора.",
@@ -280,7 +280,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E036",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Прикрепи заметку Мио к временной линии.",
@@ -344,7 +344,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E038",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Соедини подпись Аки с её силуэтом на снимке.",
@@ -408,7 +408,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E039",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Прикрепи квитанцию о перевозке к её владельцу.",
@@ -472,7 +472,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E040",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Открой деталь снимка, которую пока не рассматривала Мио.",
@@ -536,7 +536,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E041",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Соедини строку дневника с дорожной схемой.",
@@ -600,7 +600,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "rice",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -643,7 +643,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "tea",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -686,7 +686,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E048",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Верни недостающую деталь в бабушкин набросок лица.",
@@ -750,7 +750,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E013",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Перенеси строку с дорожным запасом в опись отъезда.",
@@ -814,7 +814,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E014",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Прикрепи к сумме подходящую единицу из квитанции.",
@@ -878,7 +878,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E015",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Установи стрелки на время встречи из записи.",
@@ -942,7 +942,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "moonfan",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -985,7 +985,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "lantern",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -1028,7 +1028,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "pitcher",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -1071,7 +1071,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "bonsai",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -1114,7 +1114,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "coin",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -1157,7 +1157,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E024",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Положи образец из сада рядом с запиской.",
@@ -1221,7 +1221,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E025",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Верни закладку в нужную колонку недельного календаря.",
@@ -1285,7 +1285,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E026",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Положи билет на нужную полку схемы шкафа.",
@@ -1349,7 +1349,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E027",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Отметь на плане место спрятанной записки.",
@@ -1413,7 +1413,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E028",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Верни сдачу в нужную часть коробки.",
@@ -1477,7 +1477,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "map",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -1520,7 +1520,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "mountain",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -1563,7 +1563,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "river",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -1606,7 +1606,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E032",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Прикрепи письмо к соответствующему состоянию автора.",
@@ -1670,7 +1670,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E033",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Сохрани эмоциональную пометку из письма.",
@@ -1734,7 +1734,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "sun",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -1777,7 +1777,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "field",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -1820,7 +1820,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E001",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Восстанови первый ориентир маршрута по количеству камней.",
@@ -1884,7 +1884,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E002",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Восстанови ориентир у развилки по количеству камней.",
@@ -1948,7 +1948,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E003",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Верни на карту фрагмент у мостика.",
@@ -2012,7 +2012,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E004",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Восстанови число досок на рисунке мостика.",
@@ -2076,7 +2076,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E005",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Отметь последний ориентир по количеству камней.",
@@ -2140,7 +2140,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E006",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Перенеси пачку с нужной отметкой в опись писем.",
@@ -2204,7 +2204,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E007",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Выбери следующую пачку по отметке дневника.",
@@ -2268,7 +2268,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E008",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Продолжи опись третьей пачкой.",
@@ -2332,7 +2332,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E009",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Перенеси четвёртую пачку на стол.",
@@ -2396,7 +2396,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E010",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Заверши опись количеством из записи на крышке.",
@@ -2460,7 +2460,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E011",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Соедини почтовый расход с подходящей квитанцией.",
@@ -2524,7 +2524,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E012",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Положи к адресной книге следующую квитанцию.",
@@ -2588,7 +2588,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "compass",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -2631,7 +2631,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "envelope",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -2674,7 +2674,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "postcard",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -2717,7 +2717,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "scarf",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -2760,7 +2760,7 @@
       "actionType": "SEARCH_TARGET",
       "actionId": "suitcase",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "finding": "Мио сохранила находку рядом с дневником. Ещё одна деталь старого дома стала частью истории."
     },
@@ -2803,7 +2803,7 @@
       "actionType": "EVIDENCE_ACTION",
       "actionId": "E050",
       "reviewStatus": "source_checked",
-      "humanReview": "pending",
+      "humanReview": "author_approved",
       "source": "Genki 1 supplied list 001–050",
       "evidence": {
         "prompt": "Открой нужное отделение последнего шкафчика.",
@@ -2828,5 +2828,17 @@
         "clue": "Справа — возвращённый конверт и сохранённый рисунок. Последняя страница дневника нашлась."
       }
     }
-  ]
+  ],
+  "languageReview": {
+    "status": "approved",
+    "reviewer": "Матвеева Виктория",
+    "level": "N4",
+    "scope": [
+      "readings",
+      "meanings",
+      "examples",
+      "translations"
+    ],
+    "entriesReviewed": 50
+  }
 }

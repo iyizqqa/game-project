@@ -13,4 +13,5 @@ app=app.replace(start,'data='+json.dumps(json.loads((d/'content.json').read_text
 html=(d/'index.html').read_text().replace('<link rel="stylesheet" href="./style.css">','<style>'+(d/'style.css').read_text()+'</style>').replace('<link rel="icon" href="./assets/icon.svg" type="image/svg+xml">','')
 html=html.replace('<script type="module" src="./app.js"></script>','<script type="module">'+engine+'\n'+art+'\n'+app+'</script>')
 (root/'Kyoto_House.html').write_text(html)
+(root/'index.html').write_text(html)
 print('Built standalone game:',(root/'Kyoto_House.html').stat().st_size,'bytes')

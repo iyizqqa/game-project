@@ -34,3 +34,27 @@ test('every room uses a different local painting and the dormant scene reveals n
 test('a bounding-box corner outside a target silhouette cannot count as a find',()=>{
  const o=scenes[0].find(o=>o.targetId==='book');const x=o.x+.002,y=o.y+.002;assert.equal(pointInObject(o,x,y),false);assert.notEqual(objectAt(0,x,y)?.targetId,'book');
 });
+
+test('two failed attempts select stronger help without solving or charging twice',()=>{
+ let s=act(freshProgress(),'BEGIN_ROOM');const e=currentEntry(data,s),wrong=e.options.find(o=>o.id!==e.correctOptionId).id;
+ s=act(act(s,'ANSWER',wrong),'ANSWER',wrong);s=act(s,'HINT');
+ assert.equal(s.hints[e.id+':strong'],true);assert.equal(s.usedHints[0],1);
+ assert.equal(s.phase,'CLUE');assert.equal(s.learned.length,0);assert.equal(s.wrong,2);
+ assert.ok(validProgress(data,s));assert.deepEqual(act(s,'HINT'),s);
+ s=act(s,'ANSWER',e.correctOptionId);s=act(s,'HINT');
+ assert.equal(s.hints[e.id+':search'],true);assert.equal(s.usedHints[0],2);assert.ok(validProgress(data,s));
+});
+
+test('the 50 records retain the exact room assignment and source indices in the original specification',()=>{
+ const expected=['日本人私今女男見行食飲口','万円時月火水木金土曜上下中','半山川元気天田一二三四五','六七八九十百千東西南北出右'];
+ assert.deepEqual(data.rooms.map((r,i)=>roomEntries(data,i).map(e=>e.kanji).join('')),expected);
+ assert.deepEqual(data.entries.map(e=>e.sourceIndex).sort((a,b)=>a-b),Array.from({length:50},(_,i)=>i+1));
+});
+
+test('every released teaching record carries author approval; an unreviewed record is rejected',()=>{
+ assert.equal(data.languageReview.status,'approved');assert.equal(data.languageReview.entriesReviewed,50);
+ assert.equal(data.languageReview.level,'N4');
+ assert.ok(data.entries.every(e=>e.humanReview==='author_approved'));
+ const d=structuredClone(data);d.entries[0].humanReview='pending';
+ assert.ok(validateContent(d,scenes).includes(d.entries[0].id+': reading/review'));
+});

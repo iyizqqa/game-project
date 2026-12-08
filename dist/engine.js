@@ -67,7 +67,7 @@ export function transition(data, previous, action) {
    if(s.room===3)s.phase='ENDING';else{s.room++;s.step=0;s.phase='ROOM_INTRO';}break;
   case 'HINT':{
    if(!['CLUE','SEARCH','EVIDENCE'].includes(s.phase))break;
-   const kind=s.phase==='SEARCH'?'search':s.hints[e.id+':context']?'strong':'context';
+   const kind=s.phase==='SEARCH'?'search':((s.errors[e.id]||0)>=2||s.hints[e.id+':context'])?'strong':'context';
    const key=e.id+':'+kind;
    if(s.hints[key]){feedback='Подсказка уже открыта. Повторный просмотр бесплатный.';break;}
    if(s.usedHints[s.room]>=3){feedback='Сора устал: три подсказки этой комнаты уже использованы.';break;}
@@ -96,7 +96,7 @@ export function validateContent(data, scenes) {
  data.entries.forEach(e=>{
   if(e.id!==`K${String(e.sourceIndex).padStart(3,'0')}`||!e.targetWord.includes(e.kanji))failures.push(e.id+': source');
   for(const field of ['targetWord','reading','meaning','example','exampleReading','exampleTranslation','context'])if(!e[field])failures.push(e.id+': '+field);
-  if(!/^[ぁ-ゖー]+$/.test(e.reading)||e.reviewStatus!=='source_checked')failures.push(e.id+': reading/review');
+  if(!/^[ぁ-ゖー]+$/.test(e.reading)||e.reviewStatus!=='source_checked'||e.humanReview!=='author_approved')failures.push(e.id+': reading/review');
   if(e.options.length!==4||new Set(e.options.map(o=>o.text)).size!==4||e.options.filter(o=>o.id===e.correctOptionId).length!==1)failures.push(e.id+': options');
   const expected=e.questionType==='reading'?e.reading:e.meaning;
   if(e.options.find(o=>o.id===e.correctOptionId)?.text!==expected)failures.push(e.id+': answer');

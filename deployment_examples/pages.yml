@@ -21,7 +21,7 @@ jobs:
       - name: Rebuild standalone game
         run: python3 tools/build_standalone.py
       - name: Check reproducible output
-        run: git diff --exit-code -- Kyoto_House.html
+        run: git diff --exit-code -- Kyoto_House.html index.html
       - name: Check standalone bootstrap
         run: node tools/check_standalone.mjs
       - name: Configure Pages
